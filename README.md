@@ -10,6 +10,7 @@ Each example runs with one command. CI runs every example that has an `expected.
 | SOLID · Open/closed principle | Java · Python · JavaScript | [design/solid/02-open-closed](design/solid/02-open-closed/) |
 | Node.js API from zero · Episode 1: your first HTTP server | Node.js | [nodejs-api/01-first-http-server](nodejs-api/01-first-http-server/) |
 | Node.js API from zero · Episode 2: routes and HTTP methods | Node.js | [nodejs-api/02-routes-and-methods](nodejs-api/02-routes-and-methods/) |
+| Node.js API from zero · Episode 3: JSON body and validation | Node.js | [nodejs-api/03-json-body-and-validation](nodejs-api/03-json-body-and-validation/) |
 | Python tips: `zip`, `enumerate` vs `range`, variable names | Python | [python/tips](python/tips/) |
 | Python built-ins: `abs` | Python | [python/built-in-functions](python/built-in-functions/) |
 

@@ -1,12 +1,13 @@
 # Node.js API from zero
 
 The code for the CodeCanvas Collective series "Node.js API from zero": one small tasks API,
-built in 10 weekly steps. Each folder holds the code exactly as it is at the end of that episode.
+built in 10 steps. Each folder holds the code exactly as it is at the end of that episode.
 
 | Episode | What you build | Folder |
 |---|---|---|
 | 1 | Your first HTTP server | [01-first-http-server](01-first-http-server/) |
 | 2 | Routes and HTTP methods | [02-routes-and-methods](02-routes-and-methods/) |
+| 3 | JSON body and validation | [03-json-body-and-validation](03-json-body-and-validation/) |
 
 A new folder arrives with each episode.
 
