@@ -6,6 +6,7 @@ built in 10 steps. Each folder holds the code exactly as it is at the end of tha
 | Episode | What you build | Folder |
 |---|---|---|
 | 1 | Your first HTTP server | [01-first-http-server](01-first-http-server/) |
+| 2 | Routes and HTTP methods | [02-routes-and-methods](02-routes-and-methods/) |
 
 A new folder arrives with each episode.
 
