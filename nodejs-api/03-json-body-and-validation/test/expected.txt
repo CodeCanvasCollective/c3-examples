@@ -1,0 +1,14 @@
+Listening on port 3000
+GET /tasks -> 200 application/json [{"id":1,"title":"Learn Node.js"},{"id":2,"title":"Build an API"}]
+POST /tasks {"title":"Write tests"} -> 201 application/json {"id":3,"title":"Write tests"}
+POST /tasks {"title":"  Ship it  "} -> 201 application/json {"id":4,"title":"Ship it"}
+POST /tasks {"title":"x","done":true} -> 201 application/json {"id":5,"title":"x"}
+POST /tasks hello -> 400 application/json {"error":"Body must be JSON"}
+POST /tasks (empty) -> 400 application/json {"error":"Body must be JSON"}
+POST /tasks {} -> 400 application/json {"error":"title must be a string"}
+POST /tasks {"title":42} -> 400 application/json {"error":"title must be a string"}
+POST /tasks null -> 400 application/json {"error":"title must be a string"}
+POST /tasks {"title":""} -> 400 application/json {"error":"title must not be empty"}
+POST /tasks {"title":"   "} -> 400 application/json {"error":"title must not be empty"}
+GET /tasks -> 200 application/json [{"id":1,"title":"Learn Node.js"},{"id":2,"title":"Build an API"},{"id":3,"title":"Write tests"},{"id":4,"title":"Ship it"},{"id":5,"title":"x"}]
+DELETE /tasks -> 404 application/json {"error":"Not found"}
