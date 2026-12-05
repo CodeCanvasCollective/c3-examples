@@ -1,0 +1,9 @@
+{
+  "name": "tasks-api",
+  "version": "1.0.0",
+  "description": "Episode 3 of 'Node.js API from zero': JSON body and validation",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
